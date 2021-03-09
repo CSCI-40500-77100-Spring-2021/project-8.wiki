@@ -1,6 +1,9 @@
 
  
-***
+## Persona
+
+
+
  Bobby is 14 a freshman in high school from Austin, Texas. Bobby likes video games, football, and hanging out with his friends. Bobby is familiar with social media and understands what a chatbot is. 
 
  He is known as the class clown and always wants to make his friends laugh, and findings new ways to do so. He posts on social media such as tik-tok and snapchat, and wants to make content to entertain his friends and followers.
