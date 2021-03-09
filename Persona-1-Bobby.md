@@ -1,4 +1,4 @@
-# Persona 1 Bobby
+
  
 ***
  Bobby is 14 a freshman in high school from Austin, Texas. Bobby likes video games, football, and hanging out with his friends. Bobby is familiar with social media and understands what a chatbot is. 
