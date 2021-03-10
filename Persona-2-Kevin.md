@@ -8,3 +8,11 @@
 1. Kevin wants to be able to use the app without creating an account.
 2. Kevin wants a desktop and mobile experience for sidekick.
 3. Kevin wants a quick, creative, and human-like chatbot.
+
+# Scenario 2
+ Kevin always notices others using sidekick on social media platforms so he tries it out as a way of getting involved with others socially. He uses the app's simple UI to instantly get entertained and involved in sidekick. He can easily share his experiences with others online on social media straight through the app. He can view his history with sidekick, and even save recordings whenever he wants to replay his enjoyment with sidekick. Through constant interaction, Kevin finds that he wants to customize his sidekick with different voices and other settings to make his experience better. Through sidekick, he has gained countless hours of enjoyment as well as a great way to interact with others.
+
+## User Stories
+1. Kevin wants to be able to share his sidekick experiences online
+2. Kevin wants to be able to save certain recordings of his chats with sidekick
+3. Kevin wants to be able to customize/finetune his sidekick to his liking.
