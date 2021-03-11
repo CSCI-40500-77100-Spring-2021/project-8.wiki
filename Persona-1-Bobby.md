@@ -21,11 +21,12 @@
 
 ## Scenario 2
 
-Bobby uses the sidekick very often, even when his hands are full. He knows that he needs to click start every time so the chatbot can listen to him and respond. But because he has his hands full, he isn’t able to use the bot. He finds that the chatbot is inconvenient because he has to do such an action every time and is tired of many of the other AI bots that need a similar activation such as “Hey, siri!” or “Hey, Google!”. He wants to be able to communicate with the chatbot at all times without feeling like his privacy is being invaded.
+Bobby uses the sidekick very often, even when his hands are full. He knows that he needs to click start every time so the chatbot can listen to him and respond. But because he has his hands full, he isn’t able to use the bot. He finds that the chatbot is inconvenient because he has to do such an action every time and is tired of many of the other AI bots that need a similar activation such as “Hey, siri!” or “Hey, Google!”. He wants to be able to communicate with the chatbot at all times without feeling like his privacy is being invaded. He fears that his personal data and privacy will be sold to companies to profit from.
 
 ### User story
-1. bobby wants a continuous speech mode
+1. bobby wants to be able to speak with the chatbot without needing to press a button every time
 2. bobby also doesn't want his privacy to be breached
+3. He also doesn't want his information/data to be sold
 
 
 
