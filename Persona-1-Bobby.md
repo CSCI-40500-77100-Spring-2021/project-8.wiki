@@ -19,7 +19,13 @@
  2. Bobby wants to be able to change the voice the bot talks to him with.
  3. Bobby wants to be able to see his chat history.
 
+## Scenario 2
 
+Bobby uses the sidekick very often, even when his hands are full. He knows that he needs to click start every time so the chatbot can listen to him and respond. But because he has his hands full, he isn’t able to use the bot. He finds that the chatbot is inconvenient because he has to do such an action every time and is tired of many of the other AI bots that need a similar activation such as “Hey, siri!” or “Hey, google!”. He wants to be able to communicate with the chatbot at all times without feeling like his privacy is being invaded.
+
+### User story
+1. bobby wants a continuous speech mode
+2. bobby also doesnt want his privacy being breached
 
 
 
